@@ -2,7 +2,7 @@ function closePopup() {
     document.getElementById("popup").style.display = "none";
 }
 
-// UNIVERSITY
+
 function showUni() {
     let uni = document.getElementById("uniSelect").value;
     let result = document.getElementById("uniResult");
@@ -18,13 +18,13 @@ function showUni() {
     }
 }
 
-// HOUSING
+
 function showHousing() {
     document.getElementById("housingResult").innerHTML =
     "Private Rent | Student Housing | Shared Accommodation";
 }
 
-// JOBS
+
 function showJobs() {
     document.getElementById("jobResult").innerHTML =
     "Indeed, LinkedIn, Reed | Apply with CV";
@@ -52,7 +52,6 @@ function showService(type) {
     }
 }
 
-// NAME
 function capitalizeName() {
     let name = document.getElementById("name");
     let words = name.value.toLowerCase().split(" ");
@@ -64,7 +63,6 @@ function capitalizeName() {
     name.value = words.join(" ");
 }
 
-// EMAIL
 function fixEmail() {
     let email = document.getElementById("email");
     email.value = email.value.replace(/\s/g, "");
@@ -73,7 +71,6 @@ function fixEmail() {
     }
 }
 
-// PHONE
 function onlyNumbers() {
     let phone = document.getElementById("phone");
     phone.value = phone.value.replace(/[^0-9]/g, "");
@@ -83,7 +80,6 @@ function onlyNumbers() {
     phone.value = "+" + phone.value;
 }
 
-// FORM
 function validateForm() {
     alert("Submitted Successfully!");
     document.querySelector("form").reset();
